@@ -1,0 +1,102 @@
+[
+    {
+        "name": "Pearl Milk Tea",
+        "price": 75,
+        "image": "https://imbibemagazine.com/wp-content/uploads/2024/01/Brown-Sugar-Milk-Tea-with-Homemade-Boba-Pearls-768x651.jpg"
+    },
+    {
+        "name": "Okinawa Milk Tea",
+        "price": 85,
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFlBOzIipwdp-purRs3dj4O04TaZ7BGZQwKQ&s"
+    },
+    {
+        "name": "Hokkaido Milk Tea",
+        "price": 85,
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT21FcZx0Bovw2NbI366UqzvioTtPv5e99M9w&s"
+    },
+    {
+        "name": "Wintermelon Milk Tea",
+        "price": 80,
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9kFOgcdIeXxN9B2vNRqcb1KrhUgNL8lV5ug&s"
+    },
+    {
+        "name": "Assam Milk Tea",
+        "price": 75,
+        "image": "https://sugaryums.com/wp-content/uploads/2023/07/Assam-Milk-Tea-Recipe-SugarYums-5.jpg"
+    },
+    {
+        "name": "Cheesecake Milk Tea",
+        "price": 100,
+        "image": "https://www.thepeachkitchen.com/wp-content/uploads/2020/04/Cheesecake-Topping2.png"
+    },
+    {
+        "name": "Cream Cheese Milk Tea",
+        "price": 105,
+        "image": "https://www.twistandmake.com/hs-fs/hubfs/twist-and-make-images/New-Twist-and-Make-Recipes/640-Images/149-cream-cheese-milk-tea-eden.jpg?width=640&height=640&name=149-cream-cheese-milk-tea-eden.jpg"
+    },
+    {
+        "name": "Wintermelon Cream Cheese",
+        "price": 95,
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTf-Y2KVJzscfqa2lXRcTEBTYvcCivoTem76w&s"
+    },
+    {
+        "name": "Matcha Milk Tea",
+        "price": 95,
+        "image": "https://takestwoeggs.com/wp-content/uploads/2023/03/Matcha-Milk-Tea-Takestwoeggs-sq.jpg"
+    },
+    {
+        "name": "Chocolate Milk Tea",
+        "price": 90,
+        "image": "https://entirelyelizabeth.com/wp-content/uploads/2022/11/IMG_1811.jpg"
+    },
+    {
+        "name": "Taro Milk Tea",
+        "price": 90,
+        "image": "https://hungryinthailand.com/wp-content/uploads/2025/03/taro-milk-tea-boba.webp"
+    },
+    {
+        "name": "Cookies & Cream Milk Tea",
+        "price": 100,
+        "image": "https://media-cdn.tripadvisor.com/media/photo-p/1c/ca/2d/43/cookies-and-cream-milk.jpg"
+    },
+    {
+        "name": "Mango Fruit Tea",
+        "price": 80,
+        "image": "https://laughingspatula.com/wp-content/uploads/2025/05/iced-tea-in-a-drinking-glass.jpg"
+    },
+    {
+        "name": "Strawberry Fruit Tea",
+        "price": 80,
+        "image": "https://letthebakingbegin.com/wp-content/uploads/2016/05/Strawberry-Iced-Tea-refreshing-drink-made-of-fresh-strawberries-and-brewed-tea-Let-the-Baking-Begin_-3.jpg"
+    },
+    {
+        "name": "Passion Fruit Tea",
+        "price": 85,
+        "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQzVy3cn9u313w3KML4eC-eNNKohxIVpcLKF39vkVudaibztabA"
+    },
+    {
+        "name": "Lemon Yakult Tea",
+        "price": 90,
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTF3yUA7FI2YnzrshWPRTgni49lh_ma9BlIwQ&s"
+    },
+    {
+        "name": "Brown Sugar Milk Tea",
+        "price": 110,
+        "image": "https://takestwoeggs.com/wp-content/uploads/2021/04/Brown-Sugar-Milk-Tea-Boba-Recipe-Takestwoeggs-Easy-Asian-Inspired-Recipes-sq.jpg"
+    },
+    {
+        "name": "Brown Sugar Fresh Milk",
+        "price": 120,
+        "image": "https://www.foxyfolksy.com/wp-content/uploads/2020/06/brown-sugar-milk-tea.jpg"
+    },
+    {
+        "name": "Yakult Milk Tea",
+        "price": 95,
+        "image": "https://images.summitmedia-digital.com/cosmo/images/2020/06/22/yakult-milk-tea-recipe-1592810033.jpg"
+    },
+    {
+        "name": "Coffee Milk Tea",
+        "price": 95,
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2TlxtacbG0wimjjPfppDjMuuR87a2YjCIxA&s"
+    }
+]
