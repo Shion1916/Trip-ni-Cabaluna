@@ -55,16 +55,27 @@
             <div class="menu" id="menu-list"></div>
         </section>
 
-        
+
         <section class="menu-section" id="order">
             <div class="order-box">
                 <h2>Your Order</h2>
+
                 <ul id="orderList"></ul>
-                <h3>Total: $<span id="total">0</span></h3>
+
+                <h3>Total: ₱<span id="total">0</span></h3>
+
+                <div class="order-actions">
+                    <button class="button" onclick="showPaymentMethod()">
+                        Pay Now
+                    </button>
+
+                    <button class="button cancel-btn" onclick="cancelOrder()">
+                        Cancel Order
+                    </button>
+                </div>
             </div>
         </section>
 
-        
         <section class="about-section" id="about">
             <div class="section-container">
                 <h2 class="section-title">About Us</h2>
@@ -76,7 +87,6 @@
                 </p>
             </div>
         </section>
-
         
         <section class="contact-section" id="contact">
             <div class="section-container">
